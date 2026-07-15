@@ -1,0 +1,16 @@
+{
+  "name": "动物算术探险",
+  "short_name": "动物算术",
+  "description": "适合7岁孩子的100以内加减法练习工具",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbf8ed",
+  "theme_color": "#2f7655",
+  "icons": [
+    { "src": "./icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
